@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+<div class="site-wrapper">
+  <header>
+    <h1>Visited Places Records</h1>
+  </header>
+    <section class="Pictures">
+        
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPncshrJIWcPxZitbnhXJHtLkHpVvGMKOGDw&s" alt="tokyo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIAp6TIh_g0tYF268fwbxxL44fpVW38BjJBw&s" alt="india">
+    </section><br>
+  <main>
+    <section class="form-box">
+      <input type="text" id="new-location" placeholder="Location Name"><br>
+      <input type="text" id="new-landmarks" placeholder="Landmarks (comma separated)"><br>
+      <input type="text" id="new-time" placeholder="Time of Year"><br>
+      <textarea id="new-notes" placeholder="Notes..."></textarea><br>
+      <button id="submit-place">ADD TO LOG</button><br>
+    </section>
+
+    <div class="display-grid">
+      <ul id="place-names"></ul> <div id="details-area">
+        <p class="placeholder">Click a location to view details.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Travel tracks</p>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
