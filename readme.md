@@ -1,5 +1,5 @@
 ## PlaceBook: My Journey Log
-Live Site: Insert Your Live Link Here
+Live Site: https://khamismembo81.github.io/Visited-Places/
 
 ## Description
 PlaceBook is a minimalist digital journal for travelers to document and organize their visited destinations. It uses an object-oriented approach to store rich details about every trip, including landmarks, seasonal timing, and personal notes.
